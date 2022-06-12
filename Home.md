@@ -16,11 +16,18 @@ Other players can see you move if you are within their eyesight. Each player's f
  - `run forward`: Move 2 units forward
  - `run left`: Turn 90 degrees left and then run forward
  - `run right`: Turn 90 degrees right and then run forward
- - `turn left`: Turn 90 degrees left
- - `turn right`: Turn 90 degrees right
+ - `swim forward`: Swim forward. Only works on water
+ - `swim left`: Turn 90 degrees left and swim forward. Only works on water.
+ - `swim right`: Turn 90 degrees right and swim forward. Only works on water.
+ - `turn slight left`: Turn 30 degrees left
+ - `turn left`: Turn 60 degrees left
+ - `turn hard left`: Turn 90 degrees left
+ - `turn slight right`: Turn 30 degrees right
+ - `turn right`: Turn 60 degrees right
+ - `turn hard right`: Turn 90 degrees right
  - `turn around`: Turn 180 degrees around, facing backwards
- - `sit down`: Regenerates energy slowly. Can only be done from a standing or laying down position beforehand. You can turn while sitting.
- - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down.
+ - `sit down`: Regenerates energy slowly. Can only be done from a standing or laying down position beforehand. You can turn while sitting. Cannot be done while swimming.
+ - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down. Cannot be done while swimming.
 
 ### Speaking
 Speaking does not cost energy. Other players can hear you speak even if you are behind them, but you have to be close enough to them. Yelling can be heard 5 times farther away and whispering can only be heard 5 times closer that regular speaking.
