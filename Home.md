@@ -42,3 +42,4 @@ Speaking does not cost energy. Other players can hear you speak even if you are 
  - `vibe check`: Get status of the player, including energy and health level
  - `look`: View the environment
  - `check patch notes`: List the recent patch notes
+ - `help` or `?`: Display a help message and a link to this wiki
