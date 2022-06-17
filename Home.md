@@ -41,3 +41,4 @@ Speaking does not cost energy. Other players can hear you speak even if you are 
  - `exit`: Stop playing
  - `vibe check`: Get status of the player, including energy and health level
  - `look`: View the environment
+ - `check patch notes`: List the recent patch notes
