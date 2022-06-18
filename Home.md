@@ -26,6 +26,13 @@ Other players can see you move if you are within their eyesight. Each player's f
  - `turn right`: Turn 60 degrees right
  - `turn hard right`: Turn 90 degrees right
  - `turn around`: Turn 180 degrees around, facing backwards
+ - `turn to face north`: Reset your angle to face north
+ - `turn to face south`: Reset your angle to face south
+ - `turn to face east`: Reset your angle to face east
+ - `turn to face west`: Reset your angle to face west
+ - `turn a little to the right`: Turn a small and random amount to the right (between 0 and PI/6 radian degrees)
+ - `turn a little to the left`: Turn a small and random amount to the left (between 0 and PI/6 radian degrees)
+ - `turn to face west`: Reset your angle to face west
  - `sit down`: Regenerates energy slowly. Can only be done from a standing or laying down position beforehand. You can turn while sitting. Cannot be done while swimming.
  - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down. Cannot be done while swimming.
  - `teleport to <username>`: Teleport to a user. Only available to admins.
