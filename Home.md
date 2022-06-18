@@ -28,6 +28,7 @@ Other players can see you move if you are within their eyesight. Each player's f
  - `turn around`: Turn 180 degrees around, facing backwards
  - `sit down`: Regenerates energy slowly. Can only be done from a standing or laying down position beforehand. You can turn while sitting. Cannot be done while swimming.
  - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down. Cannot be done while swimming.
+ - `teleport to <username>`: Teleport to a user. Only available to admins.
 
 ### Speaking
 Speaking does not cost energy. Other players can hear you speak even if you are behind them, but you have to be close enough to them. Yelling can be heard 5 times farther away and whispering can only be heard 5 times closer that regular speaking.
