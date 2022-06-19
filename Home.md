@@ -37,6 +37,10 @@ Other players can see you move if you are within their eyesight. Each player's f
  - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down. Cannot be done while swimming.
  - `teleport to <username>`: Teleport to a user. Only available to admins.
 
+### Attacking
+Attacks cost energy to perform. Your target (another player or an NPC) must be close enough to you for a hit to land successfully. You also need to be facing them. If you are hurt enough by attacks you will die and respawn.
+ - `punch`: Attack the player in front of you
+
 ### Speaking
 Speaking does not cost energy. Other players can hear you speak even if you are behind them, but you have to be close enough to them. Yelling can be heard 5 times farther away and whispering can only be heard 5 times closer that regular speaking.
 
