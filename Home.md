@@ -35,7 +35,12 @@ Other players can see you move if you are within their eyesight. Each player's f
  - `turn to face west`: Reset your angle to face west
  - `sit down`: Regenerates energy slowly. Can only be done from a standing or laying down position beforehand. You can turn while sitting. Cannot be done while swimming.
  - `lay down`: Regenerates energy quickly. Can only be done from a standing or sitting down position beforehand. You can not turn while laying down. Cannot be done while swimming.
- - `teleport to <username>`: Teleport to a user. Only available to admins.
+
+### Admins
+These commands are only available to admin users
+
+ - `teleport to <email>`: Teleport to a user. Will place you in front of them, facing each other. It will also notify them that you teleported there
+ - `ban <email>`: Ban a user. This will disconnect them immediately if they are playing and prevent them from logging back in.
 
 ### Attacking
 Attacks cost energy to perform. Your target (another player or an NPC) must be close enough to you for a hit to land successfully. You also need to be facing them. If you are hurt enough by attacks you will die and respawn.
