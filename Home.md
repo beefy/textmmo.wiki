@@ -61,3 +61,4 @@ Speaking does not cost energy. Other players can hear you speak even if you are 
  - `check patch notes`: List the recent patch notes
  - `help` or `?`: Display a help message and a link to this wiki
  - `commit suicide`: Die and respawn
+ - `report`: nearby users will be flagged for admin review
