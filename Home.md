@@ -1,7 +1,4 @@
-Welcome to the project_title_here wiki!
-
-# Login screen
-The login screen is used for both logging in if you already have an account and signing up if you do not have an account. Simply enter both fields and press the "enter" key. If the user does not exist, it will be created. If the user does exist and you entered the wrong password, you will get a brief error message, and you will need to try again with a different username if you want to signup a new user.
+Welcome to the Text MMO wiki!
 
 # Commands
 
